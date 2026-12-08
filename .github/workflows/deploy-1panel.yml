@@ -41,6 +41,45 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Fingerprint static assets for instant CDN cache-busting
+        run: |
+          VER="${GITHUB_SHA::8}"
+          python3 - "$VER" << 'PY'
+          import os, shutil, sys
+
+          ver = sys.argv[1]
+          targets = [
+              "assets/avatar.jpg",
+              "css/tokens.css",
+              "css/scrapbook.css",
+              "css/components.css",
+              "data/portfolio.config.js",
+              "js/icons.js",
+              "js/app.js",
+          ]
+          for name in sorted(os.listdir("assets/projects")):
+              p = f"assets/projects/{name}"
+              if os.path.isfile(p):
+                  targets.append(p)
+
+          replacements = {}
+          for rel in targets:
+              stem, ext = os.path.splitext(rel)
+              versioned = f"{stem}.{ver}{ext}"
+              shutil.copy2(rel, versioned)
+              replacements[rel] = versioned
+
+          for html_or_js in ["index.html", replacements["data/portfolio.config.js"]]:
+              with open(html_or_js, "r", encoding="utf-8") as f:
+                  content = f.read()
+              for old, new in replacements.items():
+                  content = content.replace(old, new)
+              with open(html_or_js, "w", encoding="utf-8") as f:
+                  f.write(content)
+
+          print(f"Fingerprinted {len(replacements)} assets with .{ver}")
+          PY
+
       - name: Sync static files to 1Panel via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
