@@ -1,8 +1,8 @@
 DirectoryIndex index.html
 Options -Indexes
 
-# Chặn truy cập công khai tới file ẩn (.git, .nojekyll, .htaccess) và tài liệu nội bộ
-<FilesMatch "^(\.|README\.md|EDITING_GUIDE\.md)$">
+# Chặn truy cập công khai tới file ẩn (.git, .nojekyll, .htaccess, .ftp-deploy-sync-state.json) và tài liệu nội bộ
+<FilesMatch "(^\.|^(README|EDITING_GUIDE)\.md$)">
   Require all denied
 </FilesMatch>
 
