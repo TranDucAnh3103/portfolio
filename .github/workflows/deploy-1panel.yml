@@ -1,0 +1,60 @@
+name: Deploy Portfolio to 1Panel Hosting
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: onepanel-deploy
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check JavaScript syntax and required assets
+        run: |
+          node --check data/portfolio.config.js
+          node --check js/icons.js
+          node --check js/app.js
+          test -f index.html
+          test -f .htaccess
+          test -f assets/avatar.jpg
+
+  deploy:
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Sync static files to 1Panel via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.ONEPANEL_FTP_SERVER }}
+          username: ${{ secrets.ONEPANEL_FTP_USERNAME }}
+          password: ${{ secrets.ONEPANEL_FTP_PASSWORD }}
+          protocol: ftp
+          port: 21
+          server-dir: ${{ secrets.ONEPANEL_FTP_DIR }}
+          local-dir: ./
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
+            EDITING_GUIDE.md
+            .nojekyll
