@@ -1,0 +1,119 @@
+/* ==========================================================================
+   DESIGN TOKENS & BASE ACCESSIBILITY UTILITIES
+   ========================================================================== */
+
+:root {
+  --ink: #161513;
+  --paper: #e8e6e1;
+  --paper-light: #efeeea;
+  --paper-deep: #dfddd7;
+  --surface: #f7f5f0;
+  --surface-note: #fbfaf6;
+  --muted: #46443f;
+  --border-ink: rgba(22, 21, 19, 0.25);
+
+  --yellow: #f5e07a;
+  --blue: #bfd5f1;
+  --pink: #f4c9d3;
+  --green: #ddebd3;
+  --tape: rgba(232, 214, 160, 0.78);
+  --accent: #d7261e;
+
+  --f-disp: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mega: "Dela Gothic One", "Be Vietnam Pro", system-ui, sans-serif;
+  --f-hand: "Patrick Hand", cursive, sans-serif;
+  --f-serif: "Playfair Display", Georgia, serif;
+
+  --ease: cubic-bezier(0.2, 0.75, 0.2, 1);
+  --bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-color: var(--ink) var(--paper-deep);
+  scrollbar-width: thin;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--f-disp);
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--paper-deep);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ink);
+  border: 2px solid var(--paper-deep);
+  border-radius: 999px;
+}
+
+/* Focus indicators — high contrast & never obscured */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Accessible visually-hidden utility (matches modern-web-guidance) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 12px 18px;
+  background: var(--ink);
+  color: var(--surface);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  border-radius: 8px;
+  transform: translateY(-160%);
+  transition: transform 0.2s var(--ease);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

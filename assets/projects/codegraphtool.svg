@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="CodeGraphTool desktop application cover">
+  <rect width="800" height="600" fill="#F5E07A"/>
+  <rect x="74" y="72" width="652" height="456" rx="10" fill="#F7F5F0" stroke="#161513" stroke-width="4"/>
+  <!-- Header strip -->
+  <rect x="74" y="72" width="652" height="54" rx="10" fill="#161513"/>
+  <text x="108" y="106" font-family="system-ui, sans-serif" font-weight="800" font-size="22" fill="#F7F5F0">CodeGraphTool</text>
+  <text x="692" y="105" text-anchor="end" font-family="monospace" font-size="15" fill="#F5E07A">Go 1.25 · Wails v2 · ~15 MB</text>
+  <!-- ER Diagram Nodes -->
+  <g stroke="#161513" stroke-width="3">
+    <path d="M274 220 H366 M454 220 H526 M400 284 V348" fill="none" stroke="#D7261E" stroke-width="4" stroke-linecap="round"/>
+    <rect x="108" y="160" width="166" height="124" rx="8" fill="#BFD5F1"/>
+    <rect x="334" y="160" width="150" height="124" rx="8" fill="#F4C9D3"/>
+    <rect x="526" y="160" width="166" height="124" rx="8" fill="#DDEBD3"/>
+    <rect x="242" y="348" width="316" height="140" rx="8" fill="#E8E6E1"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-weight="800" font-size="16" fill="#161513">
+    <text x="128" y="196">projects</text>
+    <text x="128" y="226" font-size="13" font-weight="600" fill="#46443F">PK id · path</text>
+    <text x="128" y="250" font-size="13" font-weight="600" fill="#46443F">status · sync_at</text>
+
+    <text x="354" y="196">symbols</text>
+    <text x="354" y="226" font-size="13" font-weight="600" fill="#46443F">PK id · file</text>
+    <text x="354" y="250" font-size="13" font-weight="600" fill="#46443F">kind · edges</text>
+
+    <text x="546" y="196">trace_logs</text>
+    <text x="546" y="226" font-size="13" font-weight="600" fill="#46443F">SQLite · MySQL</text>
+    <text x="546" y="250" font-size="13" font-weight="600" fill="#46443F">Postgres · MSSQL</text>
+  </g>
+  <text x="400" y="394" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="22" fill="#161513">Interactive ER Diagram &amp; DB Reader</text>
+  <text x="400" y="428" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="15" fill="#46443F">Symbol Indexing · DOCX Reports · CSV Export</text>
+  <text x="400" y="458" text-anchor="middle" font-family="monospace" font-weight="700" font-size="14" fill="#D7261E">modernc.org/sqlite (Pure Go, No CGO)</text>
+</svg>

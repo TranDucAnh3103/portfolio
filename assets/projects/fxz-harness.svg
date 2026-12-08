@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="FXZ Harness Personal AI Agent and VPS Brain architecture">
+  <rect width="800" height="500" fill="#161513"/>
+  <g opacity="0.12" stroke="#F7F5F0" stroke-width="1">
+    <path d="M0 60H800M0 120H800M0 180H800M0 240H800M0 300H800M0 360H800M0 420H800"/>
+    <path d="M80 0V500M160 0V500M240 0V500M320 0V500M400 0V500M480 0V500M560 0V500M640 0V500M720 0V500"/>
+  </g>
+  <!-- Top Command Header -->
+  <rect x="44" y="34" width="712" height="48" rx="8" fill="#F5E07A" stroke="#161513" stroke-width="3"/>
+  <circle cx="72" cy="58" r="7" fill="#D7261E"/>
+  <circle cx="96" cy="58" r="7" fill="#2E4A36"/>
+  <text x="122" y="64" font-family="monospace" font-weight="800" font-size="16" fill="#161513">FXZ HARNESS v0.4.2 · 6 GO BINARIES · &lt; 100 MiB RAM</text>
+  <text x="734" y="64" text-anchor="end" font-family="system-ui, sans-serif" font-weight="800" font-size="13" fill="#D7261E">VPS BRAIN</text>
+
+  <!-- Connection Lines -->
+  <g stroke="#D7261E" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M220 180 H292"/>
+    <path d="M508 180 H580"/>
+    <path d="M400 246 V302"/>
+    <path d="M160 302 H640"/>
+    <path d="M160 302 V336"/>
+    <path d="M320 302 V336"/>
+    <path d="M480 302 V336"/>
+    <path d="M640 302 V336"/>
+  </g>
+
+  <!-- Left: Multi-Platform Inputs -->
+  <rect x="44" y="114" width="176" height="132" rx="10" fill="#BFD5F1" stroke="#F7F5F0" stroke-width="2.5"/>
+  <text x="132" y="146" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="15" fill="#161513">53 Discord Commands</text>
+  <text x="132" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#46443F">4 Groups · 10 Channels</text>
+  <rect x="54" y="186" width="156" height="42" rx="6" fill="#F7F5F0" stroke="#161513" stroke-width="1.5"/>
+  <text x="132" y="211" text-anchor="middle" font-family="monospace" font-weight="700" font-size="11" fill="#161513">Tailscale Portal :8091</text>
+
+  <!-- Center: Core Go Agent + 9Router -->
+  <rect x="292" y="106" width="216" height="148" rx="12" fill="#F7F5F0" stroke="#F5E07A" stroke-width="3"/>
+  <text x="400" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="18" fill="#161513">PicoClaw ReAct Core</text>
+  <text x="400" y="160" text-anchor="middle" font-family="monospace" font-weight="700" font-size="12" fill="#D7261E">Vault AES-256-GCM + PIN</text>
+  <rect x="312" y="176" width="176" height="58" rx="8" fill="#161513"/>
+  <text x="400" y="201" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="14" fill="#F5E07A">9Router-Go (:20128)</text>
+  <text x="400" y="221" text-anchor="middle" font-family="monospace" font-size="11" fill="#E8E6E1">~42 MB · Key Rotation</text>
+
+  <!-- Right: MCP Tools -->
+  <rect x="580" y="114" width="176" height="132" rx="10" fill="#F4C9D3" stroke="#F7F5F0" stroke-width="2.5"/>
+  <text x="668" y="146" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="15" fill="#161513">MCP Servers (stdio)</text>
+  <text x="668" y="172" text-anchor="middle" font-family="monospace" font-weight="700" font-size="12" fill="#161513">mcp-jira · mcp-lark</text>
+  <text x="668" y="194" text-anchor="middle" font-family="monospace" font-weight="700" font-size="12" fill="#161513">mcp-git-sys · mcp-state</text>
+  <text x="668" y="216" text-anchor="middle" font-family="monospace" font-weight="700" font-size="12" fill="#D7261E">mcp-ecosystem</text>
+
+  <!-- Bottom Row: Coordinated Ecosystem -->
+  <rect x="64" y="336" width="152" height="114" rx="10" fill="#DDEBD3" stroke="#F7F5F0" stroke-width="2"/>
+  <text x="140" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="15" fill="#161513">WaveLink</text>
+  <text x="140" y="402" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#46443F">YouTube → Audio</text>
+  <text x="140" y="424" text-anchor="middle" font-family="monospace" font-size="11" fill="#161513">Sync Pipeline</text>
+
+  <rect x="236" y="336" width="152" height="114" rx="10" fill="#F5E07A" stroke="#F7F5F0" stroke-width="2"/>
+  <text x="312" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="15" fill="#161513">MemoStack</text>
+  <text x="312" y="402" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#46443F">RAG &amp; Notes</text>
+  <text x="312" y="424" text-anchor="middle" font-family="monospace" font-size="11" fill="#161513">Self-Learning</text>
+
+  <rect x="408" y="336" width="152" height="114" rx="10" fill="#BFD5F1" stroke="#F7F5F0" stroke-width="2"/>
+  <text x="484" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="15" fill="#161513">NodePilot</text>
+  <text x="484" y="402" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#46443F">VPS Telemetry</text>
+  <text x="484" y="424" text-anchor="middle" font-family="monospace" font-size="11" fill="#161513">Docker · systemd</text>
+
+  <rect x="580" y="336" width="156" height="114" rx="10" fill="#F4C9D3" stroke="#F7F5F0" stroke-width="2"/>
+  <text x="658" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="15" fill="#161513">GitHub PRs</text>
+  <text x="658" y="402" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#46443F">0-Token Watcher</text>
+  <text x="658" y="424" text-anchor="middle" font-family="monospace" font-size="11" fill="#161513">Jira &amp; Lark Sync</text>
+</svg>
